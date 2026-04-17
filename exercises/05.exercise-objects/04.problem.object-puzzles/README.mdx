@@ -1,0 +1,11 @@
+# Level 4 — Object puzzles (harder)
+
+Implement **five** functions in `index.js`.
+
+1. **`nestFromSegments(segments, leaf)`** — Build a nested object: `['a','b'], 0` → `{ a: { b: 0 } }`. If `segments` is empty, return **`leaf`** unchanged.
+2. **`countLetters(text)`** — Count letters **a–z** case-insensitively. Keys in the result are **lowercase** letters. Ignore non-letters.
+3. **`firstByKey(items, key)`** — Deduplicate `items` by comparing `item[key]` with strict equality; keep the **first** occurrence for each distinct value.
+4. **`namesByTopScore(players)`** — `players` is `{ name: string, score: number }[]`. Return an array of names sorted by **score descending**, then **name ascending** for ties.
+5. **`renameKeys(obj, renaming)`** — `renaming` maps **old key → new key**. Return a **new** object: copy every entry from `obj`, but if the key appears in `renaming`, use the new name instead. If a key in `renaming` is missing on `obj`, ignore it.
+
+Run **`npm test`**.

@@ -1,0 +1,8 @@
+{
+  "name": "exercises_05_exercise-javascript-objects_04_solution_object-puzzles",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test index.test.js"
+  }
+}

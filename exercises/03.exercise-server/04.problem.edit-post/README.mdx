@@ -1,0 +1,13 @@
+# PATCH Post
+
+This step adds post editing.
+
+The frontend already calls `PATCH /api/posts/:id` when the user clicks **Edit**.
+
+## Tasks
+
+1. Implement `PATCH /api/posts/:id` in `backend/api.js`.
+2. Parse `req.params.id` safely.
+3. Validate `content` (required, max 500 chars).
+4. Return `404` when the post is missing.
+5. Return JSON success for successful edits.

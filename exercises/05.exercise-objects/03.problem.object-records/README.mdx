@@ -1,0 +1,11 @@
+# Level 3 — Records and lookups (medium)
+
+Implement **five** functions in `index.js`.
+
+1. **`keyById(items)`** — `items` is an array of objects that each have an `id`. Return a new object mapping **string** `id` → that object (same object reference is fine).
+2. **`groupByCategory(items)`** — Each item has a string `category`. Return an object mapping `category` → array of items **in original order** within that category.
+3. **`mergeShallow(a, b)`** — Shallow merge: keys in `b` overwrite `a`; return a **new** object (do not mutate `a` or `b`).
+4. **`mapValues(obj, fn)`** — Return a new object with the same keys; each value is `fn(oldValue, key)`.
+5. **`sumNumericValues(obj)`** — Sum every **own** value that is of type `number` (ignore strings, nested objects, etc.).
+
+Run **`npm test`**.

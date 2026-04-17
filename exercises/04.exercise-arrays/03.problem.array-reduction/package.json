@@ -1,0 +1,8 @@
+{
+  "name": "exercises_04_exercise-javascript-arrays_03_problem_array-reduction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test index.test.js"
+  }
+}

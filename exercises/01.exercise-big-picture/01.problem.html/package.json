@@ -1,0 +1,13 @@
+{
+  "name": "exercises_01_exercise-big-picture_01_problem_run-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=6001 bun --watch server.js",
+    "start": "PORT=6001 bun server.js",
+    "test": "node --test index.test.js && playwright test --trace=retain-on-failure"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.39.0"
+  }
+}

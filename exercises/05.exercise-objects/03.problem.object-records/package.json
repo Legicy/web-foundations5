@@ -1,0 +1,8 @@
+{
+  "name": "exercises_05_exercise-javascript-objects_03_problem_object-records",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test index.test.js"
+  }
+}

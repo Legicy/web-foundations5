@@ -1,0 +1,10 @@
+# Implemented `PATCH /api/posts/:id`
+
+This solution adds post editing support.
+
+- validates `:id`
+- parses and validates `content`
+- updates post content in the in-memory store
+- returns `404` when the post does not exist
+
+List/create/like/delete also remain working.

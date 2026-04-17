@@ -1,0 +1,24 @@
+# Run and see the changes
+
+## What we changed
+
+The task was only about **visible copy** and tying it to **files**. Edits belong in static HTML under `public/`, not in the server or client scripts.
+
+### Feed page — `public/index.html`
+
+- **`<title>`** → `Epic Social Demo` (browser tab label).
+- **Main heading** (`<h1>`) → `Epic Social` (was `MiniBook`).
+- **Tagline** under the heading → `What's on your mind?` (was `One-page social feed`). In HTML you may use a straight apostrophe or encode it as `What&apos;s on your mind?`.
+
+### Login page — `public/login.html`
+
+The same **hero title** and **tagline** appear on the login screen. Update them there too so both pages match and the tests pass.
+
+## Workbook answers — `index.js`
+
+| Answer          | Value              | Why                                                                       |
+| --------------- | ------------------ | ------------------------------------------------------------------------- |
+| `defaultPort`   | `3000`             | `server.js` uses `Number(process.env.PORT ?? 3000)` when `PORT` is unset. |
+| `homePageTitle` | `Epic Social Demo` | Must match the exact `<title>` text on `public/index.html`.               |
+
+🐨 Prefer retrying from the **problem** step first—use this folder to compare when you are stuck, not as a copy-paste shortcut.

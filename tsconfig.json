@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"noEmit": true,
+		"target": "ES2022",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"skipLibCheck": true
+	},
+	"files": ["scripts/tsconfig-root.stub.ts"],
+	"exclude": ["node_modules"],
+	"references": []
+}

@@ -1,0 +1,10 @@
+# Implemented `/api/posts/:id/like`
+
+This solution adds a working like endpoint.
+
+- parses `:id` from route params
+- validates the id
+- increments likes in the in-memory posts store
+- returns `404` when a post does not exist
+
+`/api/posts` and delete are also working.

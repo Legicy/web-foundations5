@@ -1,0 +1,11 @@
+# Level 2 — Shaping objects (easy → medium)
+
+Implement **five** functions in `index.js`.
+
+1. **`withDefaults(overrides, defaults)`** — Shallow merge: start from `defaults`, then copy keys from `overrides` on top (override wins).
+2. **`pick(obj, keys)`** — New object containing only the listed keys that exist on `obj`. Preserve the **order of `keys`** in the result object (build entries in that order).
+3. **`omit(obj, keys)`** — New object **without** the listed keys.
+4. **`tally(values)`** — Count how many times each string appears; return an object mapping value → count.
+5. **`invert(map)`** — Swap keys and values. Assume every value is a string and values are **unique** (so the result is a plain object).
+
+Run **`npm test`**.

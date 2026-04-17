@@ -1,0 +1,8 @@
+{
+  "name": "exercises_04_exercise-javascript-arrays_02_problem_array-mapping",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test index.test.js"
+  }
+}

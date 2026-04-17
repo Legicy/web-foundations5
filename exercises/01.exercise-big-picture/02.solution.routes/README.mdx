@@ -1,0 +1,28 @@
+# Routes
+
+## What you were mapping
+
+1. **HTML for `/` (when logged in)** — Exported from `backend/routes.js` in the `pageRoutes` object. That file decides which file under `public/` is returned for each path.
+2. **JSON feed list** — `GET /api/posts` (see `public/app.js`: the client loads the feed from that path). Handlers live in `backend/api.js` under the `apiRoutes` map.
+
+## Workbook answers — `index.js`
+
+| Answer | Value | Why |
+|--------|--------|-----|
+| `fileServingHomePage` | `backend/routes.js` | This module exports `pageRoutes` and serves `public/index.html` for `/` when the user has a session. |
+| `jsonFeedPath` | `/api/posts` | Matches the URL the feed script uses to fetch posts as JSON. |
+
+## Code changes for the tasks
+
+### 1. Login page URL: `/login` → `/sign-in`
+
+- In `backend/routes.js`, register the page under **`/sign-in`** (still serving `public/login.html` — only the URL changes).
+- Update **redirects** that sent people to the login **page** so they use `/sign-in` (for example after logout or when auth is required). **`/api/login`** stays as the form `action`; that is the API route, not the page.
+
+Any **links** or **`window.location`** that pointed at `/login` for the sign-in screen should use **`/sign-in`** instead.
+
+### 2. Post detail page: `/posts/:id`
+
+- Add a **`/posts/:id`** entry in `pageRoutes` that requires a logged-in user (same pattern as `/` and `/profile`) and returns `public/post.html`.
+
+🐨 Prefer retrying from the **problem** step first—use this folder to compare when you are stuck, not as a copy-paste shortcut.

@@ -1,0 +1,10 @@
+{
+  "name": "exercises_01_exercise-big-picture_03_problem_trace-login",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}

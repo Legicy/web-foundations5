@@ -1,0 +1,9 @@
+{
+  "name": "exercise-03-step-03-problem",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js"
+  }
+}

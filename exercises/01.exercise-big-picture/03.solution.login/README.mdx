@@ -1,0 +1,24 @@
+# Login
+
+## Part 1 — Trace the form (`index.js`)
+
+Open `public/login.html` and the **`/api/login`** handler in `backend/api.js`.
+
+The sign-in form submits with **`method="post"`** and **`action="/api/login"`**. The workbook answers in `index.js` record that:
+
+| Answer | Value |
+|--------|--------|
+| `loginFormMethod` | `post` |
+| `loginFormAction` | `/api/login` |
+
+So the browser sends a **POST** to the **login API**; the server parses the body and sets the session cookie on success.
+
+## Part 2 — Why login failed (fix in `backend/api.js`)
+
+The HTML form field names are **`username`** and **`password`**.
+
+The problem app’s login handler read **`email`** / **`pass`** instead. Those keys are missing on a normal form submit, so the server never saw the real credentials and login always failed.
+
+The solution handler reads **`username`** and **`password`** (for both `FormData` and JSON bodies), matching the form.
+
+🐨 Prefer retrying from the **problem** step first—reading this code beats copying answers.

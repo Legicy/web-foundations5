@@ -1,0 +1,8 @@
+{
+  "name": "exercises_05_exercise-javascript-objects_02_solution_object-shaping",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test index.test.js"
+  }
+}
